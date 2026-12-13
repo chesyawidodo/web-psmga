@@ -1,0 +1,405 @@
+:root {
+    --maroon-dark: #3B0911;
+    --maroon-main: #5C111E;
+    --maroon-hover: #751929;
+    --maroon-soft: #F7ECEE;
+    --gold-accent: #E09F3E;
+    --bg-cream: #FAF7F5;
+    --text-dark: #2B1B1D;
+    --text-muted: #6E5D60;
+    --border-light: #E8DCDD;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+}
+
+/* ==================== NAVBAR PUBLIK ==================== */
+.public-navbar {
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--border-light);
+    padding: 14px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--maroon-dark);
+}
+
+.brand-box img {
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.brand-text h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: var(--maroon-main);
+}
+
+.brand-text small {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.public-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.public-nav-links a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.public-nav-links a:hover,
+.public-nav-links a.active {
+    color: var(--maroon-main);
+}
+
+/* ==================== TOMBOL ==================== */
+.btn-maroon {
+    background-color: var(--maroon-main);
+    color: #FFFFFF !important;
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-maroon:hover {
+    background-color: var(--maroon-hover);
+}
+
+.btn-gold {
+    background-color: var(--gold-accent);
+    color: #2B1B1D !important;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-gold:hover {
+    filter: brightness(0.95);
+}
+
+.btn-outline-maroon {
+    background: transparent;
+    color: var(--maroon-main) !important;
+    border: 1.5px solid var(--maroon-main);
+    padding: 9px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.btn-outline-maroon:hover {
+    background: var(--maroon-soft);
+}
+
+/* ==================== HERO BERANDA ==================== */
+.hero-banner {
+    background: linear-gradient(135deg, var(--maroon-dark) 0%, #58121E 100%);
+    color: #FFFFFF;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.hero-eyebrow {
+    color: var(--gold-accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.hero-content h1 {
+    font-size: 46px;
+    line-height: 1.15;
+    margin: 0 0 14px;
+    font-weight: 800;
+}
+
+.hero-tagline {
+    font-size: 20px;
+    font-weight: 500;
+    color: #F3E5E7;
+    margin-bottom: 14px;
+}
+
+.hero-desc {
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #DEC8CC;
+    margin-bottom: 28px;
+}
+
+.hero-logo-box {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 18px;
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hero-logo-box img {
+    width: 240px;
+    height: 240px;
+    border-radius: 16px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ==================== LAYOUT SIDEBAR DASHBOARD ==================== */
+.dashboard-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 255px;
+    background-color: var(--maroon-dark);
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 22px 16px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 200;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 8px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    margin-bottom: 18px;
+}
+
+.sidebar-brand img {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.sidebar-brand span {
+    font-weight: 800;
+    font-size: 14px;
+    line-height: 1.25;
+    letter-spacing: 0.4px;
+}
+
+.sidebar-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #B9969C;
+    margin: 0 0 10px 10px;
+    font-weight: 700;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    color: #E6D3D6;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.sidebar-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+}
+
+.sidebar-menu a.active {
+    background-color: var(--maroon-hover);
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.sidebar-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 14px;
+}
+
+.btn-logout-sidebar {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #E6D3D6;
+    padding: 10px 14px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-logout-sidebar:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #FFFFFF;
+}
+
+/* ==================== KONTEN UTAMA DASHBOARD ==================== */
+.main-area {
+    margin-left: 255px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar-dashboard {
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--border-light);
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar-title h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--maroon-main);
+}
+
+.topbar-title p {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    color: var(--text-muted);
+}
+
+.role-badge {
+    background-color: var(--maroon-soft);
+    color: var(--maroon-main);
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.content-body {
+    padding: 28px 32px;
+}
+
+/* ==================== KARTU & TABEL ==================== */
+.card-psmga {
+    background: #FFFFFF;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 2px 10px rgba(59, 9, 17, 0.03);
+    margin-bottom: 22px;
+}
+
+.stat-value {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 6px 0 0;
+}
+
+.table-psmga {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.table-psmga th {
+    background-color: var(--maroon-soft);
+    color: var(--maroon-main);
+    text-align: left;
+    padding: 12px 14px;
+    font-weight: 700;
+}
+
+.table-psmga td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.badge-status {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.bg-menunggu { background: #FEF3C7; color: #92400E; }
+.bg-diverifikasi, .bg-lulus, .bg-dipublikasikan { background: #D1FAE5; color: #065F46; }
+.bg-perlu_perbaikan { background: #FFEDD5; color: #9A3412; }
+.bg-tidak_lulus, .bg-draft { background: #FEE2E2; color: #991B1B; }
+
+@media (max-width: 768px) {
+    .sidebar { width: 100%; position: relative; height: auto; }
+    .main-area { margin-left: 0; }
+}
